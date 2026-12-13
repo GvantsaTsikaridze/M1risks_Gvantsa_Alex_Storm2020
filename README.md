@@ -3,7 +3,8 @@
 **Author:** Gvantsa Tsikaridze — M1 Environmental Hazards and Risks Management, Université Côte d'Azur
 
 **Course:** GIS Programming — Final project (December 2026)
-
+link to collab:
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GvantsaTsikaridze/M1risks_Gvantsa_Alex_Storm2020/blob/main/Project_Alex_Storm_Gvantsa.ipynb)
 ## Research question
 
 **Were the "safe" zones of Saint-Martin-Vésubie really safe during Storm Alex?**
